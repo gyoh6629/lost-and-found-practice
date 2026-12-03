@@ -1,0 +1,3 @@
+interface:
+  display_name: "Code Quality Check"
+  short_description: "Run pytest, flake8, and Lizard before a PR"
